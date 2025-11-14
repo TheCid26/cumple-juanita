@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Juanita</title>
+    <link rel="stylesheet" href="Css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Feliz 73° Cumpleaños, Juanita 🎉</h1>
+
+        <img src="Img/juanita.jpeg" class="foto" alt="Foto de Juanita">
+
+        <p class="mensaje" id="textoMaquina">
+            Hoy celebramos tu vida, tu alegría y todos los momentos hermosos que has regalado.
+            ¡Que este nuevo año esté lleno de amor, salud y sonrisas!
+        </p>
+
+        <div class="botones">
+            <button id="btnMusica">🎵 Reproducir Música</button>
+            <button id="btnVideo">🎬 Ver Video</button>
+        </div>
+
+    </div>
+
+    <!-- CONTENEDOR DE GLOBOS -->
+    <div id="globosContainer"></div>
+
+    <!-- MODAL DEL VIDEO -->
+    <div id="modalVideo" class="modal">
+        <div class="modal-content">
+            <span id="cerrarModal" class="cerrar">&times;</span>
+            <video id="videoJuanita" controls>
+                <source src="Video/juanita.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <audio id="audioCumple" src="Music/fc.mp3"></audio>
+
+    <script src="Js/script.js"></script>
+</body>
+
+</html>
